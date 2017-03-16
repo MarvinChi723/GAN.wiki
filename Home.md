@@ -24,3 +24,4 @@ the basic idea of maximum likelihood is to define a model that provides an estim
 * Their essential idea is using randomness to solve problems that might be deterministic in principle. They are often used in physical and mathematical problems and are most useful when it is difficult or impossible to use other approaches. 
 * Monte Carlo methods are mainly used in three distinct problem classes:[1] optimization, numerical integration, and generating draws from a probability distribution.
 5. Jensen–Shannon divergence: is a method of measuring the similarity between two probability distributions.
+  ![alt text](https://wikimedia.org/api/rest_v1/media/math/render/svg/f2b4b683f73e3e1cd325265a2dc08d2136f957c8)
