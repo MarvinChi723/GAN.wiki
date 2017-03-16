@@ -26,4 +26,5 @@ the basic idea of maximum likelihood is to define a model that provides an estim
 5. Jensen–Shannon divergence: is a method of measuring the similarity between two probability distributions.
   
   ![alt text](https://wikimedia.org/api/rest_v1/media/math/render/svg/f2b4b683f73e3e1cd325265a2dc08d2136f957c8)
+
   ![alt text](https://wikimedia.org/api/rest_v1/media/math/render/svg/b1c44a164308ced602825bacc5122ca7d4715c78)
