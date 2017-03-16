@@ -16,4 +16,4 @@ the basic idea of maximum likelihood is to define a model that provides an estim
 * Markov property: A stochastic process has the Markov property if the conditional probability distribution of future states of the process (conditional on both past and present states) depends only upon the present state, not on the sequence of events that preceded it. 
 2. Boltzmann machine: A Boltzmann machine is a type of stochastic recurrent neural network and Markov Random Field
 3. Empirical distribution function: It is the distribution function associated with the empirical measure of a sample. This cumulative distribution function is a step function that jumps up by 1/n at each of the n data points. Its value at any specified value of the measured variable is the fraction of observations of the measured variable that are less than or equal to the specified value.
-  ![alt text](https://en.wikipedia.org/wiki/Empirical_distribution_function#/media/File:Empirical_CDF.png)
+  ![alt text](https://upload.wikimedia.org/wikipedia/commons/1/17/Empirical_CDF.png)
