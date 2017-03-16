@@ -1,11 +1,13 @@
-### GAN(Generative Adversarial Network)
-1.Definition:
+# GAN(Generative Adversarial Network)
+1. Definition:
 GAN is a generative model, and here we means model that takes a training set, consisting of samples drawn from a distribution P_data, and learns to represent an estimate of that distribution somehow. GAN is designed focus primarily on sample generation although it is possible to design GANs to do other tasks.
 
-2.maximum likelihood estimation:
+2. maximum likelihood estimation:
 the basic idea of maximum likelihood is to define a model that provides an estimate of a probability distribution, parameterised by parameter θ.
 
 * maximum likelihood = minimising KL divergence
 * KL divergence: is a measure (but not a metric) of the non-symmetric difference between two probability distributions P and Q. is a measure of the information gained when one revises one's beliefs from the prior probability distribution Q to the posterior probability distribution P. Math defination:
   ![alt text](https://wikimedia.org/api/rest_v1/media/math/render/svg/b1c44a164308ced602825bacc5122ca7d4715c78)
 ---
+## The classification of GAN:
+  ![alt text](https://monaen.gitbooks.io/computer-vision-learning-notes/content/assets/Screenshot%20from%202017-01-09%2001:18:27.png)
