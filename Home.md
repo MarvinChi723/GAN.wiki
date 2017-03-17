@@ -28,3 +28,7 @@ the basic idea of maximum likelihood is to define a model that provides an estim
 * ![alt text](https://wikimedia.org/api/rest_v1/media/math/render/svg/f2b4b683f73e3e1cd325265a2dc08d2136f957c8)
 
 * ![alt text](https://wikimedia.org/api/rest_v1/media/math/render/svg/b1c44a164308ced602825bacc5122ca7d4715c78)
+
+---
+1. Batch Normalisation: The main purpose of batch normalization is to im- prove the optimization of the model, by reparameterizing the model so that the mean and variance of each feature are determined by a single mean parameter and a single variance parameter associated with that feature, rather than by a complicated interaction between all of the weights of all of the layers used to extract the feature.
+---
